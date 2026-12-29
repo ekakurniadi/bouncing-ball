@@ -4,7 +4,7 @@
 #include<stdlib.h>
 #include<time.h>
 
-void main(void) {
+int main(void) {
 	int x, y, ax, ay;
 	clrscr();
 	randomize();
@@ -21,4 +21,5 @@ void main(void) {
 		if(x <= 2 || x >= 79) ax = -ax;
 		if(y <= 2 || y >= 24) ay = -ay;
 	}
+	return 0;
 }
